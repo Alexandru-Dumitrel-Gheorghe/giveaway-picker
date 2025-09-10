@@ -1,0 +1,56 @@
+{
+  "brand": "Fair Giveaway",
+  "nav_features": "Features",
+  "nav_how": "How it works",
+  "nav_start": "Start",
+
+  "hero_title": "Random Picker",
+  "hero_sub": "Enter names, hit <b>Start</b> and let the screen do the show: 3-2-1 countdown, confetti and the winner front and center.",
+  "hero_label": "List of names",
+  "hero_placeholder": "Add one name per line…",
+  "hero_entries": "entries",
+  "hero_btn": "🎉 Start Draw",
+
+  "tooltip_help": "Enter one name per line, or upload a text file",
+  "tab_manual": "Manual input",
+  "tab_file": "File upload",
+  "upload_click": "Click to upload a file",
+  "upload_hint": "(TXT or CSV, one name per line)",
+
+  "feature_random": "Random draw",
+  "feature_fast": "Fast & simple",
+  "feature_history": "Saved history",
+
+  "btn_clear": "Clear",
+  "btn_drawing": "Drawing...",
+
+  "history_title": "Draw history",
+
+  "features_title": "Why it’s great",
+  "f1_t": "Fullscreen Popup",
+  "f1_d": "Show screen for live/streams.",
+  "f2_t": "3-2-1 Countdown",
+  "f2_d": "Suspense before revealing the winner.",
+  "f3_t": "Modern UI",
+  "f3_d": "High contrast, big type, mobile-first.",
+
+  "how_title": "How it works",
+  "how_1": "Enter names in the Hero box.",
+  "how_2": "Click <b>Start Draw</b> – the popup opens.",
+  "how_3": "3-2-1 countdown → winner with confetti.",
+
+  "footer_made": "Made by AG WebDev",
+
+  "popup_intro": "Draw starting in…",
+  "popup_selecting": "Selecting the winner...",
+  "popup_processing_hint": "This will only take a moment",
+  "popup_winner_label": "Winner",
+  "popup_congrats": "Congratulations!",
+  "popup_copy": "Copy",
+  "popup_draw_again": "Draw again",
+  "popup_close": "Close",
+
+  "lang": "Language",
+  "sound_toggle_aria": "Toggle sound",
+  "entries_count_sep": " "
+}

@@ -1,0 +1,56 @@
+{
+  "brand": "Fair Giveaway",
+  "nav_features": "Features",
+  "nav_how": "Cum funcționează",
+  "nav_start": "Start",
+
+  "hero_title": "Random Picker",
+  "hero_sub": "Introdu nume, apasă <b>Start</b> și lasă ecranul să facă show-ul: numărătoare 3-2-1, confetti și câștigătorul mare pe centru.",
+  "hero_label": "Listă de nume",
+  "hero_placeholder": "Adaugă câte un nume pe linie…",
+  "hero_entries": "înscrieri",
+  "hero_btn": "🎉 Start Draw",
+
+  "tooltip_help": "Introduceți numele, câte unul pe linie, sau încărcați un fișier text",
+  "tab_manual": "Introducere manuală",
+  "tab_file": "Încărcare fișier",
+  "upload_click": "Click pentru a încărca un fișier",
+  "upload_hint": "(TXT sau CSV, câte un nume pe linie)",
+
+  "feature_random": "Extragere aleatoare",
+  "feature_fast": "Rapid și simplu",
+  "feature_history": "Istoric extras",
+
+  "btn_clear": "Șterge",
+  "btn_drawing": "Extragere...",
+
+  "history_title": "Istoric extrageri",
+
+  "features_title": "De ce e tare",
+  "f1_t": "Popup Fullscreen",
+  "f1_d": "Ecran de show pentru live/stream.",
+  "f2_t": "Countdown 3-2-1",
+  "f2_d": "Suspans înainte de anunțarea câștigătorului.",
+  "f3_t": "UI modern",
+  "f3_d": "Contrast bun, font mare, mobile-first.",
+
+  "how_title": "Cum funcționează",
+  "how_1": "Introdu numele în caseta din Hero.",
+  "how_2": "Apasă <b>Start Draw</b> – se deschide popup-ul.",
+  "how_3": "Numărătoare 3-2-1 → apare câștigătorul cu confetti.",
+
+  "footer_made": "Creat de AG WebDev",
+
+  "popup_intro": "Tragerea începe în…",
+  "popup_selecting": "Se selectează câștigătorul...",
+  "popup_processing_hint": "Procesul va dura doar câteva momente",
+  "popup_winner_label": "Câștigător",
+  "popup_congrats": "Felicitări!",
+  "popup_copy": "Copiază",
+  "popup_draw_again": "Extrage din nou",
+  "popup_close": "Închide",
+
+  "lang": "Limba",
+  "sound_toggle_aria": "Comută sunetul",
+  "entries_count_sep": " "
+}

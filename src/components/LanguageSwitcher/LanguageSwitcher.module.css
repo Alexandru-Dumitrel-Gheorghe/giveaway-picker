@@ -1,0 +1,17 @@
+.wrap {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.label {
+  color: var(--muted);
+  font-size: 14px;
+}
+.link {
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid #2a2f5a;
+}
+.active {
+  background: #0e1230;
+}

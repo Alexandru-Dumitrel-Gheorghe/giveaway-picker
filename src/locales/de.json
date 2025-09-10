@@ -1,0 +1,56 @@
+{
+  "brand": "Fair Giveaway",
+  "nav_features": "Features",
+  "nav_how": "So funktioniert’s",
+  "nav_start": "Start",
+
+  "hero_title": "Zufallsauswahl mit <b>Countdown",
+  "hero_sub": "Namen eingeben, auf <b>Start</b> klicken und die Show genießen: 3-2-1 Countdown, Konfetti und der Gewinner groß in der Mitte.",
+  "hero_label": "Namensliste",
+  "hero_placeholder": "Je Zeile ein Name…",
+  "hero_entries": "Einträge",
+  "hero_btn": "🎉 Ziehung starten",
+
+  "tooltip_help": "Geben Sie pro Zeile einen Namen ein oder laden Sie eine Textdatei hoch",
+  "tab_manual": "Manuelle Eingabe",
+  "tab_file": "Datei-Upload",
+  "upload_click": "Klicken, um eine Datei hochzuladen",
+  "upload_hint": "(TXT oder CSV, je Zeile ein Name)",
+
+  "feature_random": "Zufällige Ziehung",
+  "feature_fast": "Schnell & einfach",
+  "feature_history": "Historie gespeichert",
+
+  "btn_clear": "Löschen",
+  "btn_drawing": "Ziehung...",
+
+  "history_title": "Ziehungs­historie",
+
+  "features_title": "Warum es stark ist",
+  "f1_t": "Fullscreen-Popup",
+  "f1_d": "Show-Screen für Live/Streams.",
+  "f2_t": "3-2-1 Countdown",
+  "f2_d": "Spannung vor der Enthüllung.",
+  "f3_t": "Modernes UI",
+  "f3_d": "Hoher Kontrast, große Schrift, mobil optimiert.",
+
+  "how_title": "So funktioniert’s",
+  "how_1": "Namen im Hero-Feld eingeben.",
+  "how_2": "Auf <b>Start Draw</b> klicken – Popup öffnet sich.",
+  "how_3": "3-2-1 Countdown → Gewinner mit Konfetti.",
+
+  "footer_made": "Erstellt von AG WebDev",
+
+  "popup_intro": "Ziehung startet in…",
+  "popup_selecting": "Gewinner wird ermittelt...",
+  "popup_processing_hint": "Das dauert nur einen Moment",
+  "popup_winner_label": "Gewinner",
+  "popup_congrats": "Glückwunsch!",
+  "popup_copy": "Kopieren",
+  "popup_draw_again": "Erneut ziehen",
+  "popup_close": "Schließen",
+
+  "lang": "Sprache",
+  "sound_toggle_aria": "Ton umschalten",
+  "entries_count_sep": " "
+}
