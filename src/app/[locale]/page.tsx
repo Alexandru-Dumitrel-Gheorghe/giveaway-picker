@@ -5,10 +5,9 @@ import ClientHome from "./ClientHome";
 export default async function Page({
   params,
 }: {
-  // 👇 tot Promise
   params: Promise<{ locale: Locale }>;
 }) {
-  const { locale } = await params; // ✅ await
+  const { locale } = await params; // ✅ obligatoriu await în Next 15
   const dict = getDict(locale);
 
   return (
